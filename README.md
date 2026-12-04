@@ -22,7 +22,7 @@ firmware reads.
 ## Installing
 
 - **On the reader:** Settings → Reader → Font Options → Download Fonts (Wi-Fi).
-- **From the SD card:** pick a family on the [Fonts page](https://eink.thebitsworld.com/fonts.html), unzip it and
+- **From the SD card:** pick a family on the [Fonts page](https://inkdex.thebitsworld.com/fonts.html), unzip it and
   copy its folder into `/fonts/` on the card.
 - **From a browser:** File Transfer on the reader → Fonts tab → upload the `.cpfont` files.
 
